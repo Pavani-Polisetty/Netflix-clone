@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix Clone</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <style>
+      input::placeholder {
+        color: #b3b3b3 !important;
+        opacity: 1;
+      }
+    </style>
+  </head>
+
+  <body class="bg-black text-white">
+    <!-- Navbar and Hero Section -->
+
+    <div class="container-fluid position-relative p-0">
+      <!-- Background Image -->
+      <img
+        src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f562aaf4-5dbb-4603-a32b-6ef6c2230136/dh0w8qv-9d8ee6b2-b41a-4681-ab9b-8a227560dc75.jpg/v1/fill/w_1192,h_670,q_70,strp/the_netflix_login_background_canada_2024__by_logofeveryt_dh0w8qv-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii9mL2Y1NjJhYWY0LTVkYmItNDYwMy1hMzJiLTZlZjZjMjIzMDEzNi9kaDB3OHF2LTlkOGVlNmIyLWI0MWEtNDY4MS1hYjliLThhMjI3NTYwZGM3NS5qcGciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.FScrpAAFnKqBVKwe2syeiOww6mfH6avq-DRHZ_uFVNw"
+        class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover opacity-25"
+        alt="Background"
+      />
+
+      <div class="position-relative">
+        <!-- Navbar -->
+
+        <nav class="navbar navbar-expand-lg bg-transparent py-4">
+          <div class="container">
+            <a class="navbar-brand" href="#">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Logonetflix.png"
+                width="150"
+                alt="Netflix"
+              />
+            </a>
+
+            <div class="ms-auto d-flex align-items-center gap-3">
+              <select
+                class="form-select form-select-sm bg-dark text-white border-secondary w-auto"
+              >
+                <option>English</option>
+                <option>हिन्दी</option>
+              </select>
+
+              <button class="btn btn-danger fw-bold">Sign In</button>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Hero Content -->
+
+        <div class="container text-center py-5">
+          <div class="row justify-content-center">
+            <div class="col-lg-9 py-5">
+              <h1 class="display-4 fw-bold">
+                Unlimited movies, TV shows and more
+              </h1>
+
+              <h3 class="fs-4 my-4">Watch anywhere. Cancel anytime.</h3>
+
+              <p class="fs-5">
+                Ready to watch? Enter your email to create or restart your
+                membership.
+              </p>
+
+              <div class="row justify-content-center g-2 mt-4">
+                <div class="col-md-7">
+                  <input
+                    type="email"
+                    class="form-control form-control-lg bg-dark text-white border-secondary"
+                    placeholder="Email address"
+                  />
+                </div>
+
+                <div class="col-md-auto">
+                  <button class="btn btn-danger btn-lg fw-bold">
+                    Get Started
+                    <i class="fa-solid fa-chevron-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trending Now -->
+
+    <section class="container py-5 border-top border-secondary border-4">
+      <h2 class="fw-bold mb-4">Trending Now</h2>
+
+      <div class="row g-4">
+        <div class="col-6 col-md-4 col-lg-2">
+          <img
+            src="https://occ-0-4857-3662.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaBZMHJoBBdXOJNnb2TTi69QoMQxhbK56lR1eO4_IHSwuBXJMqjVoEOfxf7366CVQIdSGYm0K2zTf2MybdfemKS2G2sMsPGA0qU.webp?r=71d"
+            class="img-fluid rounded"
+            alt="Movie"
+          />
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <img
+            src="https://occ-0-4857-3662.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTBDL1FyMnzLSXwdZA01QMSgAPHG67ZEKCG33pD03ryJG17Cl0ohsjFedcrYgcfvaCbQ6probvrRK6E-oZw2GQuqIijLQY71O6w.webp?r=13e"
+            class="img-fluid rounded"
+            alt="Movie"
+          />
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <img
+            src="https://occ-0-4857-3662.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTS7cpMzLKWLvEDr49jzUzRcO0TzJ0LPwuIiGzEUb9NnbqFBG4_IoTpyAQwrATrY_TevWILcsrDiaMOdu6-ubkl0N7YRmSPzUR4.webp?r=a65"
+            class="img-fluid rounded"
+            alt="Movie"
+          />
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <img
+            src="https://occ-0-4857-3662.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUnpGasrWhdMEc1JAm2QLZ8NloowKiJRPe9lBoLUydeJE_QVyEP-FVkkwIEGCg19A80LZo6nREuunMtz6O8Kx5GJFD0gO1_Lj9c.webp?r=f6e"
+            class="img-fluid rounded"
+            alt="Movie"
+          />
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <img
+            src="https://occ-0-4857-3662.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ6pSgmgL8NPOS6ibTALnZ4mhVyxyfT0QUsXRM3clksAheGiJJuUc5VxoalMHNqFcAkZkkHB2QXMbTxoIKnWL9bE4w4xUshzyEY.webp?r=f00"
+            class="img-fluid rounded"
+            alt="Movie"
+          />
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <img
+            src="https://occ-0-4857-3662.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT68pB1xlj4RpoxnAKozLR7w61nYB8xWMUAlz6-MFJuHFaK-doIvFM_jylMhlbUEPO8hyDnP32h52cISDMdQdvC774XvuyHr9Ul-pPMrIe_lyH9IgijC-RnMPHN11a8X5o7Q.webp?r=72f"
+            class="img-fluid rounded"
+            alt="Movie"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- More Reasons to Join -->
+
+    <section class="container py-5 border-top border-secondary border-4">
+      <h2 class="fw-bold mb-4">More Reasons to Join</h2>
+
+      <div class="row g-3">
+        <div class="col-md-6 col-lg-3">
+          <div class="card bg-dark text-white border-0 h-100 p-3 rounded-5r">
+            <div class="card-body">
+              <h4 class="fw-bold">Enjoy on your TV</h4>
+              <p>Watch on Smart TVs, PlayStation, Xbox, Chromecast and more.</p>
+              <i class="fa-solid fa-tv fs-1 text-danger"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card bg-dark text-white border-0 h-100 p-3">
+            <div class="card-body">
+              <h4 class="fw-bold">Download your shows</h4>
+              <p>
+                Save your favourites easily and always have something to watch.
+              </p>
+              <i class="fa-solid fa-download fs-1 text-danger"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card bg-dark text-white border-0 h-100 p-3">
+            <div class="card-body">
+              <h4 class="fw-bold">Watch everywhere</h4>
+              <p>
+                Stream unlimited movies and TV shows on your phone and laptop.
+              </p>
+              <i class="fa-solid fa-mobile-screen fs-1 text-danger"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card bg-dark text-white border-0 h-100 p-3">
+            <div class="card-body">
+              <h4 class="fw-bold">Create profiles for kids</h4>
+              <p>Send kids on adventures with their favourite characters.</p>
+              <i class="fa-solid fa-face-smile fs-1 text-danger"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Watch Everywhere -->
+
+    <!-- FAQ Section -->
+
+    <section class="container py-5 border-top border-secondary border-4">
+      <h2 class="fw-bold mb-4">Frequently Asked Questions</h2>
+
+      <div class="accordion" id="faqAccordion">
+        <div class="accordion-item bg-dark border-secondary mb-2">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed bg-dark text-white"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#faq1"
+            >
+              What is Netflix?
+            </button>
+          </h2>
+
+          <div
+            id="faq1"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faqAccordion"
+          >
+            <div class="accordion-body bg-dark text-white">
+              Netflix is a streaming service that offers movies, TV shows and
+              documentaries.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item bg-dark border-secondary mb-2">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed bg-dark text-white"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#faq2"
+            >
+              How much does Netflix cost?
+            </button>
+          </h2>
+
+          <div
+            id="faq2"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faqAccordion"
+          >
+            <div class="accordion-body bg-dark text-white">
+              Netflix offers different membership plans. Visit the official
+              website for current pricing.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item bg-dark border-secondary mb-2">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed bg-dark text-white"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#faq3"
+            >
+              Where can I watch?
+            </button>
+          </h2>
+
+          <div
+            id="faq3"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faqAccordion"
+          >
+            <div class="accordion-body bg-dark text-white">
+              You can watch Netflix on smartphones, tablets, laptops and smart
+              TVs.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item bg-dark border-secondary mb-2">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed bg-dark text-white"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#faq4"
+            >
+              Can I cancel anytime?
+            </button>
+          </h2>
+
+          <div
+            id="faq4"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faqAccordion"
+          >
+            <div class="accordion-body bg-dark text-white">
+              Yes, you can cancel your membership anytime.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item bg-dark border-secondary mb-2">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed bg-dark text-white"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#faq5"
+            >
+              Is Netflix good for kids?
+            </button>
+          </h2>
+
+          <div
+            id="faq5"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faqAccordion"
+          >
+            <div class="accordion-body bg-dark text-white">
+              Netflix provides kids profiles and child-friendly content.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Email Section -->
+
+      <div class="text-center mt-5">
+        <p class="fs-5">
+          Ready to watch? Enter your email to create or restart your membership.
+        </p>
+
+        <div class="row justify-content-center g-2">
+          <div class="col-md-7">
+            <input
+              type="email"
+              class="form-control form-control-lg bg-dark text-white border-secondary"
+              placeholder="Email address"
+            />
+          </div>
+
+          <div class="col-md-auto">
+            <button class="btn btn-danger btn-lg">
+              Get Started
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+
+    <footer class="container py-5">
+      <p class="text-secondary">Questions? Call 000-800-919-1694</p>
+
+      <div class="row mt-4">
+        <div class="col-6 col-md-3">
+          <p><a href="#" class="link-secondary">FAQ</a></p>
+          <p><a href="#" class="link-secondary">Investor Relations</a></p>
+          <p><a href="#" class="link-secondary">Privacy</a></p>
+          <p><a href="#" class="link-secondary">Speed Test</a></p>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <p><a href="#" class="link-secondary">Help Centre</a></p>
+          <p><a href="#" class="link-secondary">Jobs</a></p>
+          <p><a href="#" class="link-secondary">Cookie Preferences</a></p>
+          <p><a href="#" class="link-secondary">Legal Notices</a></p>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <p><a href="#" class="link-secondary">Account</a></p>
+          <p><a href="#" class="link-secondary">Ways to Watch</a></p>
+          <p><a href="#" class="link-secondary">Corporate Information</a></p>
+          <p><a href="#" class="link-secondary">Only on Netflix</a></p>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <p><a href="#" class="link-secondary">Media Centre</a></p>
+          <p><a href="#" class="link-secondary">Terms of Use</a></p>
+          <p><a href="#" class="link-secondary">Contact Us</a></p>
+        </div>
+      </div>
+
+      <select
+        class="form-select form-select-sm bg-dark text-white border-secondary w-auto mt-3"
+      >
+        <option>English</option>
+        <option>हिन्दी</option>
+      </select>
+
+      <p class="text-secondary mt-4">Netflix Clone</p>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
